@@ -12,9 +12,18 @@
       ```
       Your answer...
 
+Good visualization: 
+- https://public.tableau.com/app/profile/sahil.lodhi/viz/NewYorkAirbnbTravellerGuide/HomePage
+- NewYork Airbnb Traveller Guide by Sahil Lodhi
+- This visualization presents data on Airbnb listings across New York neighbourhoods. The creator of the visualization uses multiple visualization techniques such as donut chart, barplot and density map that are effective at portraying the data in an intuitive format. These choices of visualization formats are effective and do not require high amounts of cognitive load for the viewer. 
+- The visualization is pleasing to look at for the viewer and catches their attention. 
+- The visualization seems to be accurate and honestly presents data. 
+- The visualization is effective at conveying the important information in an unbiased manner. 
 
-
-
+Bad visualization: 
+- https://public.tableau.com/app/profile/chinyere.obi8867/viz/TheNobelCircle/Viz
+- The Nobel Laureate Circle | #VOTD by Chinyere Obi
+- This visualization presents information on Nobel Prize laureates. The main visualization is the central plot featuring the Nobel Prize medal and lines radiating outwards, each for a different Nobel laureate. Viewers can interact with the plot and hover over each radial segment to view more information about a particular Nobel laurate. However, since there have been ~1000 Nobel Prize winners the plot is quite condensed and it is difficult to interact with the visualization accurately. Furthermore, the radial segments are unnecessarily curved which makes it even harder to interact with. The visualization actually serves no purpose itself and serves as an overcomplicated interactive feature. 
 
 
 
@@ -23,7 +32,11 @@
       ```
       Your answer...
 
+Good visualization: 
+- The color scheme is in keeping with Airbnb colors (red and white). However the shade of red could be a bit more darker for easier readability. 
 
+Bad visualization: 
+- The central plot is unnecessary from a strictly visualization standpoint and is difficult to interact with. Another method to show this data such as a drop-down menu could be more appropriate. 
 
 
 
