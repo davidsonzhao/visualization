@@ -1,0 +1,62 @@
+
+```{r}
+
+library(tidyverse)
+
+raccoon_df <- read.csv('Toronto Raccoon Activity Index.csv')
+collisions_df <- read.csv('Motor Vehicle Collisions with KSI Data - 4326.csv')
+
+```
+
+```{r}
+
+p <- raccoon_df %>% 
+  group_by(hour) %>% 
+  mutate(sum_hour = sum(incidents_of_raccoon_human_standoff)) %>% 
+  
+  ggplot() + 
+  
+  aes(x = hour, y = sum_hour) + 
+  geom_line() + 
+  labs(title = 'Total number of raccoon-human standoffs in Toronto (Jan-Mar 2024)', 
+       x = 'Hour of day', 
+       y = 'Total number of standoffs')
+ggsave('R_hourly_raccoon_human_standoffs.png', plot = p)
+  
+
+```
+
+
+```{r}
+
+p <- collisions_df %>% 
+  
+  filter(acclass == 'Fatal Injury') %>% 
+  
+  add_count(wardname) %>%
+  
+  distinct(wardname, .keep_all = T) %>% 
+  
+  arrange(desc(n)) %>% 
+  
+  mutate(wardname = factor(wardname, levels = wardname)) %>% 
+  
+  slice_head(n = 25) %>% 
+  
+  ggplot() + 
+  
+  aes(x = wardname, y = n) + 
+  geom_col() + 
+  labs(title = 'Total number of fatal car injuries by ward (2006-2026)', 
+       x = 'Ward (ward number)', 
+       y = 'Total number of fatal car injuries') + 
+  
+  theme(axis.text.x = element_text(angle = 45, hjust = 1, vjust = 1),
+  plot.margin = margin(20, 20, 30, 20))
+
+ggsave('R_fatal_car_injuries_by_ward.png', plot = p, width = 9, height = 6, units = "in", dpi = 300)
+  
+```
+
+
+
